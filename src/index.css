@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #09090b;
+    background-color: #fafafa;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Bricolage Grotesque", "Noto Sans Devanagari", sans-serif;
+  }
+
+  .font-editorial {
+    font-family: "Cormorant Garamond", "Noto Sans Devanagari", Georgia, serif;
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}
